@@ -1,0 +1,38 @@
+{
+  "hives": [
+    {
+      "id": 1,
+      "name": "1号箱",
+      "type": "意蜂",
+      "install_date": "2024-03-01T00:00:00Z"
+    },
+    {
+      "id": 2,
+      "name": "2号箱",
+      "type": "中蜂",
+      "install_date": "2024-03-15T00:00:00Z"
+    }
+  ],
+  "inspections": [
+    {
+      "id": 1,
+      "hive_id": 1,
+      "date": "2024-03-20T00:00:00Z",
+      "queen_status": "活跃",
+      "population": "正常",
+      "disease": "无"
+    }
+  ],
+  "harvests": [
+    {
+      "id": 1,
+      "hive_id": 1,
+      "date": "2024-04-15T00:00:00Z",
+      "honey_kg": 5.2,
+      "wax_kg": 0.3
+    }
+  ],
+  "next_hive_id": 3,
+  "next_inspection_id": 2,
+  "next_harvest_id": 2
+}
